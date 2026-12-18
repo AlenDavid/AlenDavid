@@ -6,7 +6,7 @@
 
 **Staff Software Engineer at Neon**
 
-I build systems that decide fast and sell more: credit eligibility in under 50 ms (measured) at 10M+ operations an hour, and re-engagement with analysis showing a 20% sales lift. Mostly Go, on Kubernetes, with a soft spot for mentoring.
+I build systems that decide fast and sell more: credit eligibility in under 50 ms (measured) at 300k+ operations a day, and re-engagement with analysis showing a 20% sales lift. Mostly Go, on Kubernetes, with a soft spot for mentoring.
 
 📍 Brazil · Portuguese & English · 🟢 Open to mentoring — free, online
 
@@ -20,7 +20,7 @@ I build systems that decide fast and sell more: credit eligibility in under 50 m
 <table align="center">
   <tr>
     <td align="center"><h3>+20%</h3><sub>sales lift shown by analysis<br/>of re-engaged abandoned leads</sub></td>
-    <td align="center"><h3>&lt;50 ms</h3><sub>measured credit-decision time,<br/>at 10M+ audited ops per hour</sub></td>
+    <td align="center"><h3>&lt;50 ms</h3><sub>measured credit-decision time,<br/>at 300k+ audited ops a day</sub></td>
     <td align="center"><h3>750 → 0</h3><sub>vulnerabilities across 27 services,<br/>closed in one day with 50+ AI agents</sub></td>
     <td align="center"><h3>−75%</h3><sub>measured latency after moving<br/>Lambdas to EKS in Brazil</sub></td>
   </tr>
@@ -30,7 +30,7 @@ I build systems that decide fast and sell more: credit eligibility in under 50 m
 
 I'm a hands-on engineer who has worked across leadership, architecture, infrastructure, training and product roadmaps. I like designing highly available systems, and I like it even more when the team around them is learning and having a good time.
 
-Right now I'm at Neon's lending unit, where I built a lead-processing engine that decides credit eligibility in under 50 ms (measured) across 10M+ audited operations per hour, and a WhatsApp and push re-engagement flow that brings back leads who abandoned the journey, with analysis showing a 20% sales lift.
+Right now I'm at Neon's lending unit, where I built a lead-processing engine that decides credit eligibility in under 50 ms (measured) across 300k+ audited operations a day, and a WhatsApp and push re-engagement flow that brings back leads who abandoned the journey, with analysis showing a 20% sales lift.
 
 I try to build places where people feel free to talk, collaborate and ask the “dumb” questions. I give talks inside the companies I work with and at regional meetups, and I run [free online mentoring sessions](https://calendly.com/davidalen) for anyone who wants them.
 
@@ -44,7 +44,7 @@ I try to build places where people feel free to talk, collaborate and ask the �
 
 Lending business unit. Building ways for workers to access credit through many channels, whether or not they hold a Neon account.
 
-- Built a lead-processing engine that decides credit eligibility in under 50 ms (measured), handling 10M+ audited operations per hour.
+- Built a lead-processing engine that decides credit eligibility in under 50 ms (measured), handling 300k+ audited operations a day.
 - Delivered WhatsApp and push re-engagement for leads who abandoned the journey at any step, driven by the last events they generated; analysis showed a 20% sales lift.
 - Closed 750+ security vulnerabilities across 27 services in a single day by orchestrating 50+ AI agents.
 - Built a dynamic rate-limiting system so external partners get a smoother, fairer experience.
