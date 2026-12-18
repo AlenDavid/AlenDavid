@@ -6,7 +6,7 @@
 
 **Staff Software Engineer at Neon**
 
-I untangle complex systems and help teams ship reliable software — mostly in Go, on Kubernetes, with a soft spot for mentoring.
+I build systems that decide fast and sell more: credit eligibility in under 50 ms at 10M+ operations an hour, and re-engagement that lifted sales 20%. Mostly Go, on Kubernetes, with a soft spot for mentoring.
 
 📍 Brazil · Portuguese & English · 🟢 Open to mentoring — free, online
 
@@ -19,16 +19,18 @@ I untangle complex systems and help teams ship reliable software — mostly in G
 
 <table align="center">
   <tr>
+    <td align="center"><h3>+20%</h3><sub>sales lift from<br/>re-engaging abandoned leads</sub></td>
+    <td align="center"><h3>&lt;50 ms</h3><sub>credit decisions, at 10M+<br/>audited ops per hour</sub></td>
     <td align="center"><h3>160 → 0</h3><sub>security vulnerabilities<br/>across 27 services</sub></td>
     <td align="center"><h3>−75%</h3><sub>latency after moving<br/>Lambdas to EKS in Brazil</sub></td>
-    <td align="center"><h3>20+</h3><sub>Go microservices<br/>built and shipped</sub></td>
-    <td align="center"><h3>8+ yrs</h3><sub>building software, from<br/>startups to fintech</sub></td>
   </tr>
 </table>
 
 ## A little about me
 
 I'm a hands-on engineer who has worked across leadership, architecture, infrastructure, training and product roadmaps. I like designing highly available systems, and I like it even more when the team around them is learning and having a good time.
+
+Right now I'm at Neon's lending unit, where I built a lead-processing engine that decides credit eligibility in under 50 ms across 10M+ audited operations per hour, and a WhatsApp and push re-engagement flow that brings back leads who abandoned the journey — lifting sales by 20%.
 
 I try to build places where people feel free to talk, collaborate and ask the “dumb” questions. I give talks inside the companies I work with and at regional meetups, and I run [free online mentoring sessions](https://calendly.com/davidalen) for anyone who wants them.
 
@@ -42,13 +44,15 @@ I try to build places where people feel free to talk, collaborate and ask the �
 
 Lending business unit. Building ways for workers to access credit through many channels, whether or not they hold a Neon account.
 
+- Built a lead-processing engine that decides credit eligibility in under 50 ms, handling 10M+ audited operations per hour.
+- Delivered WhatsApp and push re-engagement for leads who abandoned the journey at any step, driven by the last events they generated — a 20% lift in sales.
 - Cut security vulnerabilities across 27 services from 160+ to zero.
 - Built a dynamic rate-limiting system so external partners get a smoother, fairer experience.
 - Supported the migration from AWS Lambdas in the US to EKS in Brazil, reducing latency by 75%.
 - Pushing service availability to 99.9% and response times down.
 - Created a shared knowledge base for AI-assisted development across teams.
 
-`Go` `Kubernetes` `AWS` `AI-assisted dev`
+`Go` `Event-driven` `Kubernetes` `AWS` `AI-assisted dev`
 </details>
 
 <details open>
