@@ -12,7 +12,7 @@ I build systems that decide fast and sell more: credit eligibility in under 50 m
 
 [![Website](https://img.shields.io/badge/davidalen.dev-E04A2B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://davidalen.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/david-alen)
-[![Email](https://img.shields.io/badge/Email-1C1917?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:davidalen51@gmail.com)
+[![Email](https://img.shields.io/badge/Email-1C1917?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:me@davidalen.dev)
 [![Book a chat](https://img.shields.io/badge/Book_a_chat-B5371B?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/davidalen)
 
 </div>
@@ -184,7 +184,7 @@ Worked on frontend and backend problems alongside other teams.
 I do free mentoring sessions online. Pick a slot that works for you, or just drop me a line.
 
 [![Book a free session](https://img.shields.io/badge/Book_a_free_session-B5371B?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/davidalen)
-[![Send an email](https://img.shields.io/badge/Send_an_email-1C1917?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:davidalen51@gmail.com)
+[![Send an email](https://img.shields.io/badge/Send_an_email-1C1917?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:me@davidalen.dev)
 
 <img src="./cat.gif" alt="A cat" width="240" />
 
