@@ -8,7 +8,7 @@
 
 I build systems that decide fast and sell more: credit eligibility in under 50 ms (measured) at 300k+ operations a day, and re-engagement with analysis showing a 20% sales lift. Mostly Go, on Kubernetes, with a soft spot for mentoring.
 
-📍 Brazil · Portuguese & English · 🟢 Open to mentoring — free, online
+Brazil · Portuguese & English · Open to mentoring — free, online
 
 [![Website](https://img.shields.io/badge/davidalen.dev-E04A2B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://davidalen.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/david-alen)
@@ -39,7 +39,7 @@ I try to build places where people feel free to talk, collaborate and ask the �
 ## Where I've been
 
 <details open>
-<summary><b>Staff Software Engineer · Neon</b> — May 2026 to present · Brazil 🟢</summary>
+<summary><b>Staff Software Engineer · Neon</b> — May 2026 to present · Brazil · <i>Current</i></summary>
 <br/>
 
 Lending business unit. Building ways for workers to access credit through many channels, whether or not they hold a Neon account.
@@ -155,7 +155,7 @@ Worked on frontend and backend problems alongside other teams.
 `.NET` `C#`
 </details>
 
-🎓 **Computer Science** — Universidade Feevale, 2017 — 2024
+**Computer Science** — Universidade Feevale, 2017 — 2024
 
 ## Things I work with
 
@@ -168,14 +168,14 @@ Worked on frontend and backend problems alongside other teams.
 
 ## Off the clock
 
-- 🔭 Current side project: [Gradlerust](https://github.com/AlenDavid/gradlerust), a native Rust take on Gradle. Why not?
-- 📚 Reading books about software architecture.
-- 🧠 Want to learn something new? Start with my [GraphQL examples](https://github.com/AlenDavid/graphql-examples).
-- 👯 Looking to collaborate on open source.
-- ♟️ Best chess player among my friends (they may disagree).
-- ☕ Addicted to cats and coffee.
-- 🐦 Also around at [twitter.com/davidalen_](https://twitter.com/davidalen_).
-- 😄 Pronouns: he/him/they/them
+- Current side project: [Gradlerust](https://github.com/AlenDavid/gradlerust), a native Rust take on Gradle. Why not?
+- Reading books about software architecture.
+- Want to learn something new? Start with my [GraphQL examples](https://github.com/AlenDavid/graphql-examples).
+- Looking to collaborate on open source.
+- Best chess player among my friends (they may disagree).
+- Addicted to cats and coffee.
+- Also around at [twitter.com/davidalen_](https://twitter.com/davidalen_).
+- Pronouns: he/him/they/them
 
 <div align="center">
 
