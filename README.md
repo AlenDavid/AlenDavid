@@ -21,7 +21,7 @@ I build systems that decide fast and sell more: credit eligibility in under 50 m
   <tr>
     <td align="center"><h3>+20%</h3><sub>sales lift shown by analysis<br/>of re-engaged abandoned leads</sub></td>
     <td align="center"><h3>&lt;50 ms</h3><sub>measured credit-decision time,<br/>at 300k+ audited ops a day</sub></td>
-    <td align="center"><h3>750 → 0</h3><sub>vulnerabilities across 27 services,<br/>closed in one day with 50+ AI agents</sub></td>
+    <td align="center"><h3>750 → 0</h3><sub>vulnerabilities across 27 services, closed<br/>in one day with 50+ AI agents and no downtime</sub></td>
     <td align="center"><h3>−75%</h3><sub>measured latency after moving<br/>Lambdas to EKS in Brazil</sub></td>
   </tr>
 </table>
@@ -46,7 +46,7 @@ Lending business unit. Building ways for workers to access credit through many c
 
 - Built a lead-processing engine that decides credit eligibility within 50 ms on a measured 99.99% SLO, handling 300k+ audited operations a day.
 - Delivered WhatsApp and push re-engagement for leads who abandoned the journey at any step, driven by the last events they generated; analysis showed a 20% sales lift.
-- Closed 750+ security vulnerabilities across 27 services in a single day by orchestrating 50+ AI agents.
+- Closed 750+ security vulnerabilities across 27 services in a single day by orchestrating 50+ AI agents, with no downtime.
 - Built a dynamic rate-limiting system so external partners get a smoother, fairer experience.
 - Supported the migration from AWS Lambdas in the US to EKS in Brazil, cutting measured latency by 75%.
 - Pushing service availability to 99.9% and response times down.
